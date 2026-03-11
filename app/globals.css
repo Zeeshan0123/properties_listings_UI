@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --font-jost: var(--font-jost);
+  --font-marcellus: var(--font-marcellus);
+  
+  --color-primary: #9a6b42;
+  --color-secondary: #c1a994;
+  
+  --background-image-gold-gradient: linear-gradient(to right, rgba(32,21,13,1) 0%, rgba(141,103,73,1) 50%, rgba(32,21,13,1) 100%);
+  --background-image-gold-gradient-alt: linear-gradient(to right, rgba(67,47,31,1) 0%, rgba(140,102,73,1) 50%, rgba(67,47,31,1) 100%);
+}
+
+@layer base {
+  body {
+    @apply font-jost text-[#2c2c2c];
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-marcellus;
+  }
+}
+
+@layer utilities {
+  .bg-gold-gradient {
+    background: var(--background-image-gold-gradient);
+  }
+  
+  .bg-gold-gradient-alt {
+    background: var(--background-image-gold-gradient-alt);
+  }
+  
+  .text-shadow-sm {
+    text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+  }
+}
